@@ -1,7 +1,7 @@
 # 2. Safety, Trust and Platform Responsibilities
 
 **Author:** Rico Tan Jia Xuan (20722404) | 
-**Screenshot evidence (Figures) are in `Evidence/2_Safety/`**
+**Screenshot evidence (Figures) are in `Evidence/2_Safety_Trust/`**
  
 ## 2.1 Further Investigation
 Part 1 established that iBilik's Terms of Service explicitly disclaim any obligation to verify user 
