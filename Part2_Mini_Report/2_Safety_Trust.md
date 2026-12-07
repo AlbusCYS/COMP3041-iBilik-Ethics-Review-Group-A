@@ -71,23 +71,27 @@ Professional responsibility also goes beyond simply following the terms of servi
 
 ## 2.6 References
 ACM/IEEE-CS Software Engineering Code. Software engineering code of ethics. (1997).
-`https://www.acm.org/code-of-ethics/software-engineering-code`
+https://www.acm.org/code-of-ethics/software-engineering-code
 
 iBilik. Terms of Service (n.d.).
-`https://www.ibilik.com/term`
+https://www.ibilik.com/term
 
 Malaysia Competition Commission. Book 4 (Online travel agencies). (2025).
-`https://www.mycc.gov.my/sites/default/files/%5BBook%204%5D%20Draft%20final%20report%20(OTA).pdf#19#24#19`
+https://www.mycc.gov.my/sites/default/files/%5BBook%204%5D%20Draft%20final%20report%20(OTA).pdf#19#24#19
 
 The Star. Rental scams running rampant. (2026).
-`https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382`
+https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382
 
 The Star. Rental Scam: Don't Be The Next Victim. (2026)
-`https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382`
+https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382
 
 ## Evidence Screenshots
 Figure 1: `Evidence/2_Safety_Trust/verification disclaimer.png`
+
 Figure 2: `Evidence/2_Safety_Trust/registration requirements.png`
+
 Figure 3: `Evidence/2_Safety_Trust/clause 1.03.png`
+
 Figure 4: `Evidence/2_Safety_Trust/clause 3.10.png`
+
 Figure 5: `Evidence/2_Safety_Trust/listing reliability disclaimer.png`
