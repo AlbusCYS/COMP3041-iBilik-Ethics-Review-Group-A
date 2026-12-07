@@ -86,9 +86,8 @@ The Star. Rental Scam: Don't Be The Next Victim. (2026)
 `https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382`
 
 ## Evidence Screenshots
-Figure 1: 
-Figure 2:
-Figure 3:
-Figure 4:
-Figure 5:
-
+Figure 1: `Evidence/2_Safety_Trust/verification disclaimer.png`
+Figure 2: `Evidence/2_Safety_Trust/registration requirements.png`
+Figure 3: `Evidence/2_Safety_Trust/clause 1.03.png`
+Figure 4: `Evidence/2_Safety_Trust/clause 3.10.png`
+Figure 5: `Evidence/2_Safety_Trust/listing reliability disclaimer.png`
