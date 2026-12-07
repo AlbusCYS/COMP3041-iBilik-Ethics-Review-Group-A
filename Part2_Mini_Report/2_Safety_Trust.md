@@ -1,6 +1,6 @@
 # 2. Safety, Trust and Platform Responsibilities
 
-**Author:** Rico Tan Jia Xuan (20722404)
+**Author:** Rico Tan Jia Xuan (20722404) | 
 **Screenshot evidence (Figures) are in `Evidence/2_Safety/`**
  
 ## 2.1 Further Investigation
