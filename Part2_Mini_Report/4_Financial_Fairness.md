@@ -1,7 +1,10 @@
-iBilik's financial terms meet the letter of the SE Code's honesty clauses but diverge from their purpose.
-Fees, revisions and refund restrictions are disclosed, so Clause 1.06 ("be fair and avoid deception") is arguably satisfied.
-However, the terms are drafted to protect the provider rather than to inform the user, which places them in tension with Clauses 3.01, 6.07, 1.01 and 1.07.
- 
+
+## Further investigation
+
+Part 1 found that iBilikPlus subscribers have seven days to respond to fee changes and that payments are generally non-refundable (Group A, 2026, Figures 12–13). A closer reading reveals a problem before the first payment. Clause 4.3.1(a) spells out two hundred ringgit but gives RM365.00 in brackets (Figure F1). A landlord budgeting from the words and another budgeting from the digits would set aside amounts RM165 apart. Clause 4.3.1(b) separately specifies RM200 for later top-ups. The discrepancy establishes uncertainty about the initial payment. The amount actually charged remains unverified (iBilikPlus, n.d.).
+
+The booking platform offers a useful counterexample. iBilik (2021, §§ 6–8) promises to display the total before a guest confirms and to refund the total fees within seven working days if the host cancels (Figure F2). Section 7 allows processing charges on non-ringgit payments or payouts without giving a rate. Currency therefore matters even for someone paying from Malaysia. The terms alone cannot establish when that charge first appears on screen. In a StubHub experiment, average spending per user was about 21% higher when fees appeared at checkout (Blake et al., 2021). That comparison explains why disclosure timing merits testing on iBilik.
+
 ## Stakeholders
 
 Landlords and agents who prepay need an accurate starting figure. Guests comparing stays need a total, while hosts need to know what they will receive after deductions. A parent funding a student’s booking could have money tied up during the refund window. Payment processors may levy their own payout charges, leaving support staff to explain which party made a deduction (iBilik, 2021, §§ 4, 6–8). Developers implement the pricing display and need a single, authoritative amount. The operator sets the commercial terms and undertakes to maintain the service, so it has a legitimate interest in recovering changing costs (iBilikPlus, n.d., cls. 2.2–2.3, 4.4).
