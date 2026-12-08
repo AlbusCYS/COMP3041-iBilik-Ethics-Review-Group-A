@@ -31,7 +31,7 @@ Our initial focus on disclosure missed who pays for the decision to leave. Apply
 
 ## Recommendations
 
-The operator should confirm the intended minimum, correct the terms and have developers test the displayed amount against the billing rule. Each change notice should show old and new rates, the effective date, the subscriber’s unused balance and a refund option. At search, iBilik should show the total known booking cost and identify any currency charge still to be calculated. Malaysia’s electronic trade regulations provide a local benchmark for full-price disclosure (Consumer Protection (Electronic Trade Transaction) Regulations 2024, reg. 3, sched. item 6). On Airbnb, greater fee visibility was associated with 2–4% lower cleaning fees, while hosts without cleaning fees raised nightly prices by 5–6% (Tran et al., 2024). The appropriate test is whether guests can compare totals accurately, regardless of how hosts subsequently price their rooms.
+iBilikPlus should verify the initial prepayment and test the published amount against the billing screen. Fee-change notices should show the revised rate, each subscriber’s unused balance and an option to reclaim it if they leave. This respects the original agreement while allowing the provider to retain payment for services delivered. For bookings, iBilik should show the known total in search results and flag any outstanding currency charge. To assess the benefit to guests, developers could test whether users can correctly identify the cheaper of two stays before checkout.
 
 ## References
 
