@@ -215,9 +215,14 @@ Part 1 showed that iBilikPlus allows revision of subscription, credit and mainte
 
 New screenshots provide two concrete examples. In iBilikPlus clause 4.3.1(a), the initial prepayment is described in words as **“Ringgit Malaysia Two Hundred”** but numerically as **RM365.00**; clause 4.3.1(b) lists RM200 as the subsequent minimum top-up (Figure F1). This RM165 discrepancy is an editorial or pricing ambiguity pending confirmation of the authoritative amount. Separately, iBilik's terms provide for a guest refund within seven working days when a host cancels, while allowing a 10% host cancellation service fee plus taxes (Figure F2). The fee applies to hosts, not guests.
 
-[FIGURE F1: Insert `F1-initial-prepayment(1).jpg`. Caption: Clause 4.3.1(a) specifying RM200 in words and RM365 in figures.  Add source and capture date if known.]
+| <img width="700" alt="F1-initial-prepayment" src="Evidence/4_Financial_fairness/F1-initial-prepayment.jpg" /> |
+|:---:|
+| *Figure F1: iBilikPlus clause 4.3.1(a) specifies RM200 in words but RM365 in figures; clause 4.3.1(b) lists an RM200 subsequent top-up. Captured 8 December 2026 (iBilikPlus, n.d.).* |
 
-[FIGURE F2: Insert `F2-host-cancellation(1).jpg`. Caption: Guest refund within seven working days and separate host cancellation fee of 10% plus taxes.  Add source and capture date if known.]
+
+| <img width="700" alt="F2-host-cancellation" src="Evidence/4_Financial_fairness/F2-host-cancellation.jpg" /> |
+|:---:|
+| *Figure F2: Guest refund within seven working days and separate host cancellation fee of 10% plus taxes. Captured 8 December 2026 (iBilik, 2021).* |
 
 ### 5.2 Stakeholder Analysis
 
@@ -385,10 +390,10 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 ### Appendix D — Financial Fairness
 
-[FINANCIAL FAIRNESS TEAMMATE: link Figures F1–F2 and the Part 1 evidence listed below. Keep website and iBilikPlus terms distinct.]
-
 | Evidence | File or source | Purpose |
 |---|---|---|
+| D1 | [`F1-initial-prepayment.jpg`](Evidence/4_Financial_fairness/F1-initial-prepayment.jpg) | iBilikPlus clause 4.3.1 prepayment wording and numerical-amount discrepancy (Figure F1) |
+| D2 | [`F2-host-cancellation.jpg`](Evidence/4_Financial_fairness/F2-host-cancellation.jpg) | iBilik guest refund timeframe and distinct host cancellation fee (Figure F2) |
 | D-A1 | Part 1 report, p. 11, Figure 12 | Fee revisions and seven-day decision period |
 | D-A2 | Part 1 report, p. 11, Figure 13 | Non-refundable and non-transferable payments |
 | D-A3 | Part 1 report, p. 12, Figure 14 | Website service fees and foreign-currency processing costs |
