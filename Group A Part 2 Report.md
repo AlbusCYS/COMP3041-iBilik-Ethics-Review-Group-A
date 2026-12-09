@@ -370,13 +370,11 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 ### Appendix C — Privacy
 
-[PRIVACY TEAMMATE: link Figures P1–P6 and all supporting evidence below. Keep personal information, session tokens and cookie values masked.]
-
 | Evidence | File or source | Purpose |
 |---|---|---|
-| C1 | `P1_S11_homepage_no_cookie_banner_Part1.png` | Homepage without visible consent prompt; Part 1 Figure 9 includes the browser log |
-| C2 | `S03_privacy_visit_anonymously_claim.png` | Policy statement about anonymous visits |
-| C3 | `S09_JPDP_DPO_guideline_behavioural_advertising.png` | Regular and systematic monitoring example; DPO applicability requires assessment |
+| C1 | [`P1_S11_homepage_no_cookie_banner_Part1.png`](Evidence/3_Privacy/P1_S11_homepage_no_cookie_banner_Part1.png) | Homepage without visible consent prompt; Part 1 Figure 9 includes the browser log |
+| C2 | [`S03_privacy_visit_anonymously_claim.png`](Evidence/3_Privacy/S03_privacy_visit_anonymously_claim.png) | Policy statement about anonymous visits |
+| C3 | [`S09_JPDP_DPO_guideline_behavioural_advertising.png`](Evidence/3_Privacy/S09_JPDP_DPO_guideline_behavioural_advertising.png) | Regular and systematic monitoring example; DPO applicability requires assessment |
 | C4 | Part 1 report, p. 8, Figures 7–8 | Categories of data processed by iBilikPlus |
 | C5 | Part 1 report, pp. 9–10, Figures 9–11 and Table 2 | Cookie observations, registration and masked listing-source data |
 
