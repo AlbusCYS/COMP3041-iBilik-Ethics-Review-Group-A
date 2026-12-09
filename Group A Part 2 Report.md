@@ -71,17 +71,17 @@ For Part 2, we recorded the first ten listings displayed on each of five area pa
 | Indian | 6 | 12% |
 | Chinese | 1 | 2% |
 
-*Note: Categories overlap; percentages need not sum to 100%. Source: group convenience sample of the first ten listings on five area pages (6 December 2026). See Appendix A8.
+*Note: Categories overlap; percentages need not sum to 100%. Source: group convenience sample of the first ten listings on five area pages (6 December 2026). See Appendix A8.*
 
 
-<img width="835" height="329" alt="D1_indian_other_excluded" src="https://github.com/user-attachments/assets/eb55a391-51dc-4ee5-b9b0-f9c19f452a63" />
+| <img width="700" alt="D1_indian_other_excluded" src="https://github.com/user-attachments/assets/eb55a391-51dc-4ee5-b9b0-f9c19f452a63" /> |
+|:---:|
+| *Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2).* |
 
-Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5th December 2026.
 
-
-<img width="997" height="369" alt="D2_deposit_differences" src="https://github.com/user-attachments/assets/c540d34a-23c6-44f4-b307-a3140abf2555" />
-
-Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28th October 2026.
+| <img width="700" alt="D2_deposit_differences" src="https://github.com/user-attachments/assets/c540d34a-23c6-44f4-b307-a3140abf2555" /> |
+|:---:|
+| *Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4).* |
 
 
 ### 2.2 Stakeholder Analysis
@@ -90,38 +90,40 @@ Renters face unequal visibility of accommodation and may waste time searching; t
 
 ### 2.3 Software Engineering Code Analysis
 
-**Clause 1.07—diverges:** engineers should consider factors limiting access to software's benefits. Although advertisers choose preferences, the platform implements a filter that makes exclusion simple and sometimes invisible in listing descriptions. **Clause 3.03—partially meets:** foreseeable cultural and ethical issues require active consideration. iBilik prohibits discriminatory content (Figure D3), yet provides race tags (Figure D1) and hosts explicit nationality or regional exclusions (Figure D4) (iBilik, n.d.-b). **Clause 1.02—partially meets:** the convenience of advertisers is a legitimate interest, but it must be balanced against renters and the public good. iBilik defends the feature as facilitating shared-home compatibility (Figure D5; Free Malaysia Today, 2026). Its advertiser-responsibility disclaimer (Appendix A) does not remove responsibility for interface design.
+**Clause 1.07—diverges:** engineers should consider factors limiting access to software's benefits. Although advertisers choose preferences, the platform implements a filter that makes exclusion simple and sometimes invisible in listing descriptions. **Clause 3.03—partially meets:** foreseeable cultural and ethical issues require active consideration. iBilik prohibits discriminatory content (Figure D3), yet provides race tags (Figure D1) and hosts explicit nationality or regional exclusions (Figure D4) (iBilik, n.d.-b). **Clause 1.02—partially meets:** the convenience of advertisers is a legitimate interest, but it must be balanced against renters and the public good. iBilik defends the feature as facilitating shared-home compatibility (Figure D5; Free Malaysia Today, 2026). Its advertiser-responsibility disclaimer (Appendix A6) does not remove responsibility for interface design.
 
 Edelman et al. (2017) found that Airbnb applications with distinctively African American names were 16% less likely to be accepted than otherwise identical applications with white names. Unlike our observational study of listing visibility, their experiment measured responses to applications. Meers (2024b), analysing 31,909 SpareRoom listings, found that predefined housemate preferences facilitated exclusion of housing benefit recipients. Meers (2024a) further demonstrates that changes to structuring and sorting interfaces can influence exclusion. Tushev et al. (2022), synthesising 58 studies, similarly identify software features as mechanisms enabling discrimination. Although these studies concern different markets and groups, they support the distinction between individual prejudice and platform-enabled exclusion, strengthening the case for evaluating iBilik's interface under Clauses 1.07 and 3.03.
 
 
-<img width="753" height="409" alt="D3_tos_discrimination" src="https://github.com/user-attachments/assets/0733e100-e2dc-4635-bb3e-d23dcf4f7250" />
-
-Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5th December 2026.
-
-
-<img width="635" height="691" alt="D4_explicit_discrimination" src="https://github.com/user-attachments/assets/65b3abab-23d1-4273-8cc0-4e954685616d" />
-
-Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5th December 2026.
+| <img width="650" alt="D3_tos_discrimination" src="https://github.com/user-attachments/assets/0733e100-e2dc-4635-bb3e-d23dcf4f7250" /> |
+|:---:|
+| *Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b).* |
 
 
-<img width="656" height="487" alt="D5_fmt_ibilik_statement" src="https://github.com/user-attachments/assets/39479359-3ca1-4ed9-9d2e-0f07ea0c174a" />
+| <img width="600" alt="D4_explicit_discrimination" src="https://github.com/user-attachments/assets/65b3abab-23d1-4273-8cc0-4e954685616d" /> |
+|:---:|
+| *Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7).* |
 
-Figure D5: Free Malaysia Today reporting iBilik’s compatibility justification, 13 March 2026. 
+
+| <img width="550" alt="D5_fmt_ibilik_statement" src="https://github.com/user-attachments/assets/39479359-3ca1-4ed9-9d2e-0f07ea0c174a" /> |
+|:---:|
+| *Figure D5: Free Malaysia Today reporting iBilik's compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7).* |
+
 
 ### 2.4 Ethical Reflection
 
 The dilemma is not simply autonomy versus fairness. A gender-specific shared room may respond to privacy concerns, whereas excluding a renter by race before individual assessment is substantially harder to defend. Figure D6 shows all four racial categories selected, while Figure D7 describes existing Chinese female housemates without establishing an outright race ban. Removing tags alone may displace exclusion into free text (Figure D4). The Code establishes duties but does not specify exactly where justified household preferences end and discriminatory restrictions begin.
 
 
-<img width="841" height="354" alt="D6_counterpoint" src="https://github.com/user-attachments/assets/fcf43c44-3ed4-4c49-ab69-e3367c77e160" />
+| <img width="700" alt="D6_counterpoint" src="https://github.com/user-attachments/assets/fcf43c44-3ed4-4c49-ab69-e3367c77e160" /> |
+|:---:|
+| *Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6).* |
 
-Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5th December 2026.
 
+| <img width="700" alt="D7_restriction_counterpoint" src="https://github.com/user-attachments/assets/d9d35212-e98a-4922-a29e-292e6add9384" /> |
+|:---:|
+| *Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9).* |
 
-<img width="626" height="127" alt="D7_restriction_counterpoint" src="https://github.com/user-attachments/assets/d9d35212-e98a-4922-a29e-292e6add9384" />
-
-Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5th December 2026.
 
 ### 2.5 Recommendations
 
