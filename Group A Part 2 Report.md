@@ -58,9 +58,9 @@ Digital rental platforms do more than connect tenants and advertisers: interface
 
 ### 2.1 Further Investigation and Evidence
 
-Part 1 established structured search filters for race, nationality, relationship status and occupation (Part 1, Figure 1). Figure D1 illustrates their listing-level counterpart. In Cheras, 1,834 listings became 590 under the Indian filter and 493 under Other; in Bukit Jalil, 986 became 175 and 243 respectively. These are counts of visible search results, not proof that every omitted property would reject an applicant. A listing required a deposit from non-Malaysians but not Malaysians (Figure D2); another preferred a single Chinese woman (Appendix A; Group A, 2026).
+Part 1 established structured search filters for race, nationality, relationship status and occupation (Part 1, Figure 1). Figure D1 illustrates their listing-level counterpart. In Cheras, 1,834 listings became 590 under the Indian filter and 493 under Other; in Bukit Jalil, 986 became 175 and 243 respectively. These are counts of visible search results, not proof that every omitted property would reject an applicant. A listing required a deposit from non-Malaysians but not Malaysians (Figure D2); another preferred a single Chinese woman (Appendix A2; Group A, 2026). These and the other individual listings shown in this section are documented in Appendix A9.
 
-For Part 2, we recorded the first ten listings displayed on each of five area pages—Kuala Lumpur, Petaling Jaya, Penang, Johor Bahru and Ipoh—on 6 December 2026 (n = 50). Twenty-eight listings (56%) used race tags that excluded at least one group. The Other category was excluded from 54% of all sampled listings, followed by Malay (16%), Indian (12%) and Chinese (2%); 24% excluded non-Malaysians. Three posters accounted for 19 of the 28 restricted listings, including nine associated with the “Swing & Pillows Co-living by iBilik” brand. In 26 restricted listings (93%), the restriction appeared in tags rather than the narrative description. This convenience sample is sensitive to listing order, geography and repeated advertisers, not a population prevalence estimate. Table 1 summarises the recorded exclusions. A larger reported study of 40,294 listings found race-related preferences in 43.6%, but with a different distribution of excluded groups (Yusry, 2026). The contrast reinforces the need to avoid generalising from our sample.
+For Part 2, we recorded the first ten listings displayed on each of five area pages—Kuala Lumpur, Petaling Jaya, Penang, Johor Bahru and Ipoh—on 6 December 2026 (n = 50; Appendix A8). Twenty-eight listings (56%) used race tags that excluded at least one group. The Other category was excluded from 54% of all sampled listings, followed by Malay (16%), Indian (12%) and Chinese (2%); 24% excluded non-Malaysians. Three posters accounted for 19 of the 28 restricted listings, including nine associated with the “Swing & Pillows Co-living by iBilik” brand. In 26 restricted listings (93%), the restriction appeared in tags rather than the narrative description. This convenience sample is sensitive to listing order, geography and repeated advertisers, not a population prevalence estimate. Table 1 summarises the recorded exclusions. A larger reported study of 40,294 listings found race-related preferences in 43.6%, but with a different distribution of excluded groups (Yusry, 2026). The contrast reinforces the need to avoid generalising from our sample.
 
 **Table 1. Racial exclusion in the Part 2 sample (n = 50)**
 
@@ -71,7 +71,7 @@ For Part 2, we recorded the first ten listings displayed on each of five area pa
 | Indian | 6 | 12% |
 | Chinese | 1 | 2% |
 
-*Note: Categories overlap; percentages need not sum to 100%. Source: group listing sample (6 December 2026). See Appendix A.*
+*Note: Categories overlap; percentages need not sum to 100%. Source: group convenience sample of the first ten listings on five area pages (6 December 2026). See Appendix A8.
 
 
 <img width="835" height="329" alt="D1_indian_other_excluded" src="https://github.com/user-attachments/assets/eb55a391-51dc-4ee5-b9b0-f9c19f452a63" />
