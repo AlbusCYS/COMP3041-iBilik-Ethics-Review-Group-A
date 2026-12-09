@@ -73,9 +73,16 @@ For Part 2, we recorded the first ten listings displayed on each of five area pa
 
 *Note: Categories overlap; percentages need not sum to 100%. Source: group listing sample (6 December 2026). See Appendix A.*
 
-[FIGURE D1: Insert `P2, indian and other excluded.png`. Caption: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality. Redact the advertiser name and profile photo; retain the preference labels. Add source and capture date if known.]
 
-[FIGURE D2: Insert `L4, deposit differences.png`. Caption: Advertised zero deposit for Malaysians and one-month deposit for others. Redact the advertiser name and photo. Add source and capture date if known.]
+<img width="835" height="329" alt="D1_indian_other_excluded" src="https://github.com/user-attachments/assets/eb55a391-51dc-4ee5-b9b0-f9c19f452a63" />
+
+Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5th December.
+
+
+<img width="997" height="369" alt="D2_deposit_differences" src="https://github.com/user-attachments/assets/c540d34a-23c6-44f4-b307-a3140abf2555" />
+
+Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 5th December.
+
 
 ### 2.2 Stakeholder Analysis
 
@@ -88,20 +95,33 @@ Renters face unequal visibility of accommodation and may waste time searching; t
 Edelman et al. (2017) found that Airbnb applications with distinctively African American names were 16% less likely to be accepted than otherwise identical applications with white names. Unlike our observational study of listing visibility, their experiment measured responses to applications. Meers (2024b), analysing 31,909 SpareRoom listings, found that predefined housemate preferences facilitated exclusion of housing benefit recipients. Meers (2024a) further demonstrates that changes to structuring and sorting interfaces can influence exclusion. Tushev et al. (2022), synthesising 58 studies, similarly identify software features as mechanisms enabling discrimination. Although these studies concern different markets and groups, they support the distinction between individual prejudice and platform-enabled exclusion, strengthening the case for evaluating iBilik's interface under Clauses 1.07 and 3.03.
 
 
+<img width="753" height="409" alt="D3_tos_discrimination" src="https://github.com/user-attachments/assets/0733e100-e2dc-4635-bb3e-d23dcf4f7250" />
 
-[FIGURE D3: Insert `TOS_discrimination.png`. Caption: iBilik accommodation-listing terms prohibiting discriminatory content.  Add source and capture date if known.]
+Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5th December.
 
-[FIGURE D4: Insert `P7, explicit discrimination.png`. Caption: Free-text listing excluding specified nationalities or regional groups. Redact advertiser identity; retain the highlighted wording. Add source and capture date if known.]
 
-[FIGURE D5: Insert `fmt_ibilik_statement.png`. Caption: Free Malaysia Today reporting iBilik’s compatibility justification, 13 March 2026. Crop unrelated comments or profile imagery. Add source and capture date if known.]
+<img width="635" height="691" alt="D4_explicit_discrimination" src="https://github.com/user-attachments/assets/65b3abab-23d1-4273-8cc0-4e954685616d" />
+
+Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5th December.
+
+
+<img width="656" height="487" alt="D5_fmt_ibilik_statement" src="https://github.com/user-attachments/assets/39479359-3ca1-4ed9-9d2e-0f07ea0c174a" />
+
+Figure D5: Free Malaysia Today reporting iBilik’s compatibility justification, 13 March 2026. 
 
 ### 2.4 Ethical Reflection
 
 The dilemma is not simply autonomy versus fairness. A gender-specific shared room may respond to privacy concerns, whereas excluding a renter by race before individual assessment is substantially harder to defend. Figure D6 shows all four racial categories selected, while Figure D7 describes existing Chinese female housemates without establishing an outright race ban. Removing tags alone may displace exclusion into free text (Figure D4). The Code establishes duties but does not specify exactly where justified household preferences end and discriminatory restrictions begin.
 
-[FIGURE D6: Insert `P6, counterpoint.png`. Caption: Listing selecting all four racial categories and both nationality categories. Redact advertiser name and photo. Add source and capture date if known.]
 
-[FIGURE D7: Insert `P9, restriction counterpoint.png`. Caption: Listing describing female accommodation and existing Chinese female housemates.  Add source and capture date if known.]
+<img width="841" height="354" alt="D6_counterpoint" src="https://github.com/user-attachments/assets/fcf43c44-3ed4-4c49-ab69-e3367c77e160" />
+
+Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5th December.
+
+
+<img width="626" height="127" alt="D7_restriction_counterpoint" src="https://github.com/user-attachments/assets/d9d35212-e98a-4922-a29e-292e6add9384" />
+
+Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5th December.
 
 ### 2.5 Recommendations
 
@@ -147,39 +167,23 @@ Rename the badge **“Identity Document Verified”** if that accurately describ
 
 Part 1 found analytics and advertising cookies before visible consent (Figure P1), no explicit privacy-agreement checkbox, and telephone numbers in all 20 inspected listing pages’ source; 16 contained a full name different from the display name (Part 1, Figure 11 and Table 2; Group A, 2026). These tests establish observed exposure, not the occurrence of a breach or subsequent misuse. iBilikPlus's documented categories of personal information also include identity and financial details.
 
-Part 2 compares policies and app-store declarations. The privacy policy states it was last updated on 3 May 2021 (iBilik, n.d.-a; Figure P2). It claims to honour Do Not Track while allowing third-party behavioural tracking (Figure P3a). Anonymous browsing without login does not necessarily preclude tracking; advertising based on previous visits makes the scope of anonymity unclear (Figure P3b). These statements alone do not prove tracking while Do Not Track is enabled. The reviewed policy does not clearly explain KYC identity copies. Google Play declares no data collected or shared, whereas Apple lists contact information, identifiers and other data as not linked to identity (Figures P4a–P4b; GFG Tech, 2026; iBilik Dot Com Sdn Bhd, 2026). Different platform definitions or app versions may explain this discrepancy. The privacy policy refers to notifying users within 30 business days, while Malaysian guidance concerns reporting to the Commissioner within 72 hours for reportable breaches (Figures P5a–P5b; Personal Data Protection Commissioner, 2025a). These distinct obligations warrant review, not a conclusion of regulatory non-compliance.
+Part 2 compares policies and app-store declarations. The privacy policy states it was last updated on 3 May 2021 (Figure P2). It claims to honour Do Not Track while allowing third-party behavioural tracking (Figure P3a). Anonymous browsing without login does not necessarily preclude tracking; advertising based on previous visits makes the scope of anonymity unclear (Figure P3b). These statements alone do not prove tracking while Do Not Track is enabled. The reviewed policy does not clearly explain KYC identity copies. Google Play declares no data collected or shared, whereas Apple lists contact information, identifiers and other data as not linked to identity (Figures P4a–P4b; GFG Tech, 2026; iBilik Dot Com Sdn Bhd, 2026). Different platform definitions or app versions may explain this discrepancy. The privacy policy refers to notifying users within 30 business days, while Malaysian guidance concerns reporting to the Commissioner within 72 hours for reportable breaches (Figures P5a–P5b; Personal Data Protection Commissioner, 2025a). These distinct obligations warrant review, not a conclusion of regulatory non-compliance.
 
-![Figure P1](Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png)
+[FIGURE P1: Insert `Group A Part 1 Report(6).pdf, page 9, Figure 9`. Caption: First-load homepage and recorded analytics and advertising cookies, 25 October 2026. Use both panels, not just P1_S11_homepage_no_cookie_banner_Part1.png; mask identifiers if needed. Add source and capture date if known.]
 
-*Figure P1: First-load homepage with no consent prompt, and the analytics and advertising cookies recorded before any click (Part 1, Figure 9; Group A, 2026; captured 25 October 2026).*
+[FIGURE P2: Insert `S01_privacy_policy_last_updated_3May2021.png`. Caption: Privacy policy showing the stated last-update date.  Add source and capture date if known.]
 
-![Figure P2](Evidence/3_Privacy/S01_privacy_policy_last_updated_3May2021.png)
+[FIGURE P3a: Insert `S02_privacy_DNT_vs_behavioural_tracking.png`. Caption: Do Not Track and third-party behavioural tracking clauses.  Add source and capture date if known.]
 
-*Figure P2: Privacy policy showing the stated last-update date of 3 May 2021 (iBilik, n.d.-a; captured 10 November 2026).*
+[FIGURE P3b: Insert `S04_privacy_google_ads_previous_visits_profiling.png`. Caption: Policy describing advertising based on previous visits.  Add source and capture date if known.]
 
-![Figure P3a](Evidence/3_Privacy/S02_privacy_DNT_vs_behavioural_tracking.png)
+[FIGURE P4a: Insert `S05_googleplay_ibilikplus2_no_data_collected.png`. Caption: Google Play data safety declaration, 10 November 2026.  Add source and capture date if known.]
 
-*Figure P3a: Do Not Track and third-party behavioural tracking clauses (iBilik, n.d.-a; captured 10 November 2026).*
+[FIGURE P4b: Insert `S06_apple_ibilikplus2_privacy_labels.png`. Caption: Apple App Store data not linked to identity declaration, 10 November 2026.  Add source and capture date if known.]
 
-![Figure P3b](Evidence/3_Privacy/S04_privacy_google_ads_previous_visits_profiling.png)
+[FIGURE P5a: Insert `S07_privacy_breach_30_business_days.png`. Caption: Policy wording on notifying users within 30 business days.  Add source and capture date if known.]
 
-*Figure P3b: Policy describing Google advertising based on previous visits (iBilik, n.d.-a; captured 26 November 2026).*
-
-![Figure P4a](Evidence/3_Privacy/S05_googleplay_ibilikplus2_no_data_collected.png)
-
-*Figure P4a: Google Play data safety declaration for iBilikPlus 2.0 (iBilik Dot Com Sdn Bhd, 2026; captured 10 November 2026).*
-
-![Figure P4b](Evidence/3_Privacy/S06_apple_ibilikplus2_privacy_labels.png)
-
-*Figure P4b: Apple App Store privacy labels for iBilikPlus 2.0 (GFG Tech, 2026; captured 10 November 2026).*
-
-![Figure P5a](Evidence/3_Privacy/S07_privacy_breach_30_business_days.png)
-
-*Figure P5a: Policy wording on notifying users within 30 business days (iBilik, n.d.-a; captured 26 November 2026).*
-
-![Figure P5b](Evidence/3_Privacy/S08_JPDP_breach_guideline_72_hours.png)
-
-*Figure P5b: Guideline section 6.1 on notifying the Commissioner within 72 hours (Personal Data Protection Commissioner, 2025a).*
+[FIGURE P5b: Insert `S08_JPDP_breach_guideline_72_hours.png`. Caption: Guideline section 6.1 on notification to the Commissioner within 72 hours.  Add source and capture date if known.]
 
 ### 4.2 Stakeholder Analysis
 
@@ -191,9 +195,7 @@ Visitors may be profiled without understanding the choices available. Advertiser
 
 Javed and Sajid (2024), reviewing 202 studies, identify accessibility, readability, completeness and consistency with actual practices as important dimensions of privacy-policy evaluation. This supports our comparison of iBilik's disclosures with browser observations rather than evaluating policy wording alone. Habib et al. (2019) found usability problems with deletion and opt-out mechanisms across a sample of 150 websites. This suggests that publishing privacy options is insufficient if users cannot readily exercise them. These studies inform our evaluation criteria; they do not independently demonstrate that every iBilik privacy control is deficient.
 
-![Figure P6](Evidence/3_Privacy/S10_privacy_taken_to_have_agreed.png)
-
-*Figure P6: Policy clause 1.2 treating use of the services as agreement to personal-data processing (iBilik, n.d.-a; captured 26 November 2026).*
+[FIGURE P6: Insert `S10_privacy_taken_to_have_agreed.png`. Caption: Policy clause 1.2 treating use of services as agreement to personal-data processing.  Add source and capture date if known.]
 
 ### 4.4 Ethical Reflection
 
@@ -342,8 +344,6 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 ### Appendix A — Discrimination
 
-[DISCRIMINATION TEAMMATE: link the following exact uploaded files using their actual repository paths. Redact unnecessary advertiser identifiers; include capture dates and source URLs where recorded.]
-
 | Evidence | File or source | Purpose |
 |---|---|---|
 | A1 | Part 1 report, p. 4, Figure 1 and Table 1 | Search filters and baseline availability |
@@ -355,7 +355,6 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 | A7 | `ibilik_justification(1).md` | Platform justification and external responses |
 | A8 | `ibilik_discrimination_listings(1).csv` | Original listing sample underlying Table 1 |
 
-[IMPORTANT: The uploaded A8 file is an Apple Numbers ZIP-format archive, not a valid text CSV. Export the original Numbers sheet as CSV, confirm the 50 records and recompute Table 1 before linking it. Check the actual filename after export. The current statistics are retained from the group's report, not independently validated against the dataset.]
 
 ### Appendix B — Safety and Trust
 
@@ -370,11 +369,13 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 ### Appendix C — Privacy
 
+[PRIVACY TEAMMATE: link Figures P1–P6 and all supporting evidence below. Keep personal information, session tokens and cookie values masked.]
+
 | Evidence | File or source | Purpose |
 |---|---|---|
-| C1 | [`P1_S11_homepage_no_cookie_banner_Part1.png`](Evidence/3_Privacy/P1_S11_homepage_no_cookie_banner_Part1.png) | Homepage without visible consent prompt; Part 1 Figure 9 includes the browser log |
-| C2 | [`S03_privacy_visit_anonymously_claim.png`](Evidence/3_Privacy/S03_privacy_visit_anonymously_claim.png) | Policy statement about anonymous visits |
-| C3 | [`S09_JPDP_DPO_guideline_behavioural_advertising.png`](Evidence/3_Privacy/S09_JPDP_DPO_guideline_behavioural_advertising.png) | Regular and systematic monitoring example; DPO applicability requires assessment |
+| C1 | `P1_S11_homepage_no_cookie_banner_Part1.png` | Homepage without visible consent prompt; Part 1 Figure 9 includes the browser log |
+| C2 | `S03_privacy_visit_anonymously_claim.png` | Policy statement about anonymous visits |
+| C3 | `S09_JPDP_DPO_guideline_behavioural_advertising.png` | Regular and systematic monitoring example; DPO applicability requires assessment |
 | C4 | Part 1 report, p. 8, Figures 7–8 | Categories of data processed by iBilikPlus |
 | C5 | Part 1 report, pp. 9–10, Figures 9–11 and Table 2 | Cookie observations, registration and masked listing-source data |
 
