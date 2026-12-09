@@ -149,21 +149,37 @@ Part 1 found analytics and advertising cookies before visible consent (Figure P1
 
 Part 2 compares policies and app-store declarations. The privacy policy states it was last updated on 3 May 2021 (Figure P2). It claims to honour Do Not Track while allowing third-party behavioural tracking (Figure P3a). Anonymous browsing without login does not necessarily preclude tracking; advertising based on previous visits makes the scope of anonymity unclear (Figure P3b). These statements alone do not prove tracking while Do Not Track is enabled. The reviewed policy does not clearly explain KYC identity copies. Google Play declares no data collected or shared, whereas Apple lists contact information, identifiers and other data as not linked to identity (Figures P4a–P4b; GFG Tech, 2026; iBilik Dot Com Sdn Bhd, 2026). Different platform definitions or app versions may explain this discrepancy. The privacy policy refers to notifying users within 30 business days, while Malaysian guidance concerns reporting to the Commissioner within 72 hours for reportable breaches (Figures P5a–P5b; Personal Data Protection Commissioner, 2025a). These distinct obligations warrant review, not a conclusion of regulatory non-compliance.
 
-[FIGURE P1: Insert `Group A Part 1 Report(6).pdf, page 9, Figure 9`. Caption: First-load homepage and recorded analytics and advertising cookies, 25 October 2026. Use both panels, not just P1_S11_homepage_no_cookie_banner_Part1.png; mask identifiers if needed. Add source and capture date if known.]
+![Figure P1](Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png)
 
-[FIGURE P2: Insert `S01_privacy_policy_last_updated_3May2021.png`. Caption: Privacy policy showing the stated last-update date.  Add source and capture date if known.]
+*Figure P1: First-load homepage with no consent prompt, and the analytics and advertising cookies recorded before any click (Part 1, Figure 9; Group A, 2026; captured 25 October 2026).*
 
-[FIGURE P3a: Insert `S02_privacy_DNT_vs_behavioural_tracking.png`. Caption: Do Not Track and third-party behavioural tracking clauses.  Add source and capture date if known.]
+![Figure P2](Evidence/3_Privacy/S01_privacy_policy_last_updated_3May2021.png)
 
-[FIGURE P3b: Insert `S04_privacy_google_ads_previous_visits_profiling.png`. Caption: Policy describing advertising based on previous visits.  Add source and capture date if known.]
+*Figure P2: Privacy policy showing the stated last-update date of 3 May 2021 (iBilik, n.d.; captured 10 November 2026).*
 
-[FIGURE P4a: Insert `S05_googleplay_ibilikplus2_no_data_collected.png`. Caption: Google Play data safety declaration, 10 November 2026.  Add source and capture date if known.]
+![Figure P3a](Evidence/3_Privacy/S02_privacy_DNT_vs_behavioural_tracking.png)
 
-[FIGURE P4b: Insert `S06_apple_ibilikplus2_privacy_labels.png`. Caption: Apple App Store data not linked to identity declaration, 10 November 2026.  Add source and capture date if known.]
+*Figure P3a: Do Not Track and third-party behavioural tracking clauses (iBilik, n.d.; captured 10 November 2026).*
 
-[FIGURE P5a: Insert `S07_privacy_breach_30_business_days.png`. Caption: Policy wording on notifying users within 30 business days.  Add source and capture date if known.]
+![Figure P3b](Evidence/3_Privacy/S04_privacy_google_ads_previous_visits_profiling.png)
 
-[FIGURE P5b: Insert `S08_JPDP_breach_guideline_72_hours.png`. Caption: Guideline section 6.1 on notification to the Commissioner within 72 hours.  Add source and capture date if known.]
+*Figure P3b: Policy describing Google advertising based on previous visits (iBilik, n.d.; captured 26 November 2026).*
+
+![Figure P4a](Evidence/3_Privacy/S05_googleplay_ibilikplus2_no_data_collected.png)
+
+*Figure P4a: Google Play data safety declaration for iBilikPlus 2.0 (iBilik Dot Com Sdn Bhd, 2026; captured 10 November 2026).*
+
+![Figure P4b](Evidence/3_Privacy/S06_apple_ibilikplus2_privacy_labels.png)
+
+*Figure P4b: Apple App Store privacy labels for iBilikPlus 2.0 (GFG Tech, 2026; captured 10 November 2026).*
+
+![Figure P5a](Evidence/3_Privacy/S07_privacy_breach_30_business_days.png)
+
+*Figure P5a: Policy wording on notifying users within 30 business days (iBilik, n.d.; captured 26 November 2026).*
+
+![Figure P5b](Evidence/3_Privacy/S08_JPDP_breach_guideline_72_hours.png)
+
+*Figure P5b: Guideline section 6.1 on notifying the Commissioner within 72 hours (Personal Data Protection Commissioner, 2025a).*
 
 ### 4.2 Stakeholder Analysis
 
@@ -175,7 +191,9 @@ Visitors may be profiled without understanding the choices available. Advertiser
 
 Javed and Sajid (2024), reviewing 202 studies, identify accessibility, readability, completeness and consistency with actual practices as important dimensions of privacy-policy evaluation. This supports our comparison of iBilik's disclosures with browser observations rather than evaluating policy wording alone. Habib et al. (2019) found usability problems with deletion and opt-out mechanisms across a sample of 150 websites. This suggests that publishing privacy options is insufficient if users cannot readily exercise them. These studies inform our evaluation criteria; they do not independently demonstrate that every iBilik privacy control is deficient.
 
-[FIGURE P6: Insert `S10_privacy_taken_to_have_agreed.png`. Caption: Policy clause 1.2 treating use of services as agreement to personal-data processing.  Add source and capture date if known.]
+![Figure P6](Evidence/3_Privacy/S10_privacy_taken_to_have_agreed.png)
+
+*Figure P6: Policy clause 1.2 treating use of the services as agreement to personal-data processing (iBilik, n.d.; captured 26 November 2026).*
 
 ### 4.4 Ethical Reflection
 
