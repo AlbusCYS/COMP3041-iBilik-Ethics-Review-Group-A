@@ -74,13 +74,13 @@ For Part 2, we recorded the first ten listings displayed on each of five area pa
 *Note: Categories overlap; percentages need not sum to 100%. Source: group convenience sample of the first ten listings on five area pages (6 December 2026). See Appendix A8.*
 
 <p align="center">
-  <img width="700" alt="Figure D1" src="Evidence/1_Discrimination/D1_indian_other_excluded.png" />
+  <img width="700" alt="Figure D1" src="Evidence/1_discrimination/D1_indian_other_excluded.png" />
   <br>
   <em>Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2).</em>
 </p>
 
 <p align="center">
-  <img width="700" alt="Figure D2" src="Evidence/1_Discrimination/D2_deposit_differences.png" />
+  <img width="700" alt="Figure D2" src="Evidence/1_discrimination/D2_deposit_differences.png" />
   <br>
   <em>Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4).</em>
 </p>
@@ -96,19 +96,19 @@ Renters face unequal visibility of accommodation and may waste time searching; t
 Edelman et al. (2017) found that Airbnb applications with distinctively African American names were 16% less likely to be accepted than otherwise identical applications with white names. Unlike our observational study of listing visibility, their experiment measured responses to applications. Meers (2024b), analysing 31,909 SpareRoom listings, found that predefined housemate preferences facilitated exclusion of housing benefit recipients. Meers (2024a) further demonstrates that changes to structuring and sorting interfaces can influence exclusion. Tushev et al. (2022), synthesising 58 studies, similarly identify software features as mechanisms enabling discrimination. Although these studies concern different markets and groups, they support the distinction between individual prejudice and platform-enabled exclusion, strengthening the case for evaluating iBilik's interface under Clauses 1.07 and 3.03.
 
 <p align="center">
-  <img width="700" alt="Figure D3" src="Evidence/1_Discrimination/D3_tos_discrimination.png" />
+  <img width="700" alt="Figure D3" src="Evidence/1_discrimination/D3_tos_discrimination.png" />
   <br>
   <em>Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b).</em>
 </p>
 
 <p align="center">
-  <img width="700" alt="Figure D4" src="Evidence/1_Discrimination/D4_explicit_discrimination.png" />
+  <img width="700" alt="Figure D4" src="Evidence/1_discrimination/D4_explicit_discrimination.png" />
   <br>
   <em>Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7).</em>
 </p>
 
 <p align="center">
-  <img width="700" alt="Figure D5" src="Evidence/1_Discrimination/D5_fmt_ibilik_statement.png" />
+  <img width="700" alt="Figure D5" src="Evidence/1_discrimination/D5_fmt_ibilik_statement.png" />
   <br>
   <em>Figure D5: Free Malaysia Today reporting iBilik&#x27;s compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7).</em>
 </p>
@@ -118,13 +118,13 @@ Edelman et al. (2017) found that Airbnb applications with distinctively African 
 The dilemma is not simply autonomy versus fairness. A gender-specific shared room may respond to privacy concerns, whereas excluding a renter by race before individual assessment is substantially harder to defend. Figure D6 shows all four racial categories selected, while Figure D7 describes existing Chinese female housemates without establishing an outright race ban. Removing tags alone may displace exclusion into free text (Figure D4). The Code establishes duties but does not specify exactly where justified household preferences end and discriminatory restrictions begin.
 
 <p align="center">
-  <img width="700" alt="Figure D6" src="Evidence/1_Discrimination/D6_counterpoint.png" />
+  <img width="700" alt="Figure D6" src="Evidence/1_discrimination/D6_counterpoint.png" />
   <br>
   <em>Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6).</em>
 </p>
 
 <p align="center">
-  <img width="700" alt="Figure D7" src="Evidence/1_Discrimination/D7_restriction_counterpoint.png" />
+  <img width="700" alt="Figure D7" src="Evidence/1_discrimination/D7_restriction_counterpoint.png" />
   <br>
   <em>Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9).</em>
 </p>
@@ -412,25 +412,25 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 | Evidence | File or source | Purpose |
 |---|---|---|
-| A1a | [A1_Part1_Figure1_filters.png](Evidence/1_Discrimination/A1_Part1_Figure1_filters.png) | Original search filters (Part 1, Figure 1). — Source: Group A (2026); captured: 28 October 2026. |
-| A1b | [A1_Part1_Table1_availability.png](Evidence/1_Discrimination/A1_Part1_Table1_availability.png) | Baseline availability (Part 1, Table 1). — Source: Group A (2026); captured: 28 October 2026. |
-| A2 | [A2_prefer_chinese_female_only.png](Evidence/1_Discrimination/A2_prefer_chinese_female_only.png) | Explicit race, gender and relationship preference — Source: [iBilik listing (L2)](https://www.ibilik.com/room-rentals/019aeae2-fff8-7bb1-a8ac-d942dcb7ba56/middle-room-at-elit-heights-bayan-baru-girl-only); captured: 28 October 2026 (rechecked 5 December 2026). |
-| A3 | [A3_indian_excluded.png](Evidence/1_Discrimination/A3_indian_excluded.png) | Listing with Indian category omitted — Source: [iBilik listing (L3)](https://www.ibilik.com/room-rentals/01a17c1e-6784-7453-b11e-632e94c95815/i-santorini-tg-tokong-middle-room-near-the-one-academy-straits-quay); captured: 28 October 2026 (rechecked 5 December 2026). |
-| A4a | [A4a_indian_other_excluded.png](Evidence/1_Discrimination/A4a_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
-| A4b | [A4b_indian_other_excluded.png](Evidence/1_Discrimination/A4b_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
-| A5 | [A5_deposit_differences.png](Evidence/1_Discrimination/A5_deposit_differences.png) | Additional nationality-dependent deposit example — Source: [iBilik listing (P8)](https://www.ibilik.com/room-rentals/019ffe88-df56-7c60-8aa6-d94fc4c9d2ef/bilik-sewa-konsep-hotel-zero-deposit-taman-abad-97lr); captured: 5 December 2026. |
-| A6 | [A6_listing_footer.png](Evidence/1_Discrimination/A6_listing_footer.png) | Advertiser-responsibility disclaimer — Source: iBilik listing page footer; captured: 5 December 2026. |
-| A7 | [A7_ibilik_justification.md](Evidence/1_Discrimination/A7_ibilik_justification.md) | Platform justification and external responses — Source: [Free Malaysia Today (2026)](https://www.freemalaysiatoday.com/category/nation/2026/03/13/no-discrimination-ibilik-says-race-preference-feature-to-facilitate-compatibility); captured: 13 March 2026 (published). |
-| A8 | [A8_discrimination_listings.csv](Evidence/1_Discrimination/A8_discrimination_listings.csv) | Convenience sample of the first ten listings on five area pages (n = 50); data underlying Table 1 and the Section 2.1 statistics — Source: iBilik area pages (listing URLs in file); captured: 6 December 2026. |
-| A9 | [A9_evidence_log.csv](Evidence/1_Discrimination/A9_evidence_log.csv) | Purposively selected listings illustrating discriminatory and counterpoint practices (Figures D1, D2, D4, D6, D7 and A2–A5); collected separately from, and not counted in, the A8 sample — Source: iBilik listings (URLs in file); captured: 28 October – 5 December 2026. |
-| A10 | [Person1.md](Evidence/1_Discrimination/Person1.md) | Supporting notes — Source: Group A; captured: Part 1. |
-| A-D1 | [D1_indian_other_excluded.png](Evidence/1_Discrimination/D1_indian_other_excluded.png) | Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2). |
-| A-D2 | [D2_deposit_differences.png](Evidence/1_Discrimination/D2_deposit_differences.png) | Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4). |
-| A-D3 | [D3_tos_discrimination.png](Evidence/1_Discrimination/D3_tos_discrimination.png) | Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b). |
-| A-D4 | [D4_explicit_discrimination.png](Evidence/1_Discrimination/D4_explicit_discrimination.png) | Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7). |
-| A-D5 | [D5_fmt_ibilik_statement.png](Evidence/1_Discrimination/D5_fmt_ibilik_statement.png) | Figure D5: Free Malaysia Today reporting iBilik's compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7). |
-| A-D6 | [D6_counterpoint.png](Evidence/1_Discrimination/D6_counterpoint.png) | Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6). |
-| A-D7 | [D7_restriction_counterpoint.png](Evidence/1_Discrimination/D7_restriction_counterpoint.png) | Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9). |
+| A1a | [A1_Part1_Figure1_filters.png](Evidence/1_discrimination/A1_Part1_Figure1_filters.png) | Original search filters (Part 1, Figure 1). — Source: Group A (2026); captured: 28 October 2026. |
+| A1b | [A1_Part1_Table1_availability.png](Evidence/1_discrimination/A1_Part1_Table1_availability.png) | Baseline availability (Part 1, Table 1). — Source: Group A (2026); captured: 28 October 2026. |
+| A2 | [A2_prefer_chinese_female_only.png](Evidence/1_discrimination/A2_prefer_chinese_female_only.png) | Explicit race, gender and relationship preference — Source: [iBilik listing (L2)](https://www.ibilik.com/room-rentals/019aeae2-fff8-7bb1-a8ac-d942dcb7ba56/middle-room-at-elit-heights-bayan-baru-girl-only); captured: 28 October 2026 (rechecked 5 December 2026). |
+| A3 | [A3_indian_excluded.png](Evidence/1_discrimination/A3_indian_excluded.png) | Listing with Indian category omitted — Source: [iBilik listing (L3)](https://www.ibilik.com/room-rentals/01a17c1e-6784-7453-b11e-632e94c95815/i-santorini-tg-tokong-middle-room-near-the-one-academy-straits-quay); captured: 28 October 2026 (rechecked 5 December 2026). |
+| A4a | [A4a_indian_other_excluded.png](Evidence/1_discrimination/A4a_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
+| A4b | [A4b_indian_other_excluded.png](Evidence/1_discrimination/A4b_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
+| A5 | [A5_deposit_differences.png](Evidence/1_discrimination/A5_deposit_differences.png) | Additional nationality-dependent deposit example — Source: [iBilik listing (P8)](https://www.ibilik.com/room-rentals/019ffe88-df56-7c60-8aa6-d94fc4c9d2ef/bilik-sewa-konsep-hotel-zero-deposit-taman-abad-97lr); captured: 5 December 2026. |
+| A6 | [A6_listing_footer.png](Evidence/1_discrimination/A6_listing_footer.png) | Advertiser-responsibility disclaimer — Source: iBilik listing page footer; captured: 5 December 2026. |
+| A7 | [A7_ibilik_justification.md](Evidence/1_discrimination/A7_ibilik_justification.md) | Platform justification and external responses — Source: [Free Malaysia Today (2026)](https://www.freemalaysiatoday.com/category/nation/2026/03/13/no-discrimination-ibilik-says-race-preference-feature-to-facilitate-compatibility); captured: 13 March 2026 (published). |
+| A8 | [A8_discrimination_listings.csv](Evidence/1_discrimination/A8_discrimination_listings.csv) | Convenience sample of the first ten listings on five area pages (n = 50); data underlying Table 1 and the Section 2.1 statistics — Source: iBilik area pages (listing URLs in file); captured: 6 December 2026. |
+| A9 | [A9_evidence_log.csv](Evidence/1_discrimination/A9_evidence_log.csv) | Purposively selected listings illustrating discriminatory and counterpoint practices (Figures D1, D2, D4, D6, D7 and A2–A5); collected separately from, and not counted in, the A8 sample — Source: iBilik listings (URLs in file); captured: 28 October – 5 December 2026. |
+| A10 | [Person1.md](Evidence/1_discrimination/Person1.md) | Supporting notes — Source: Group A; captured: Part 1. |
+| A-D1 | [D1_indian_other_excluded.png](Evidence/1_discrimination/D1_indian_other_excluded.png) | Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2). |
+| A-D2 | [D2_deposit_differences.png](Evidence/1_discrimination/D2_deposit_differences.png) | Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4). |
+| A-D3 | [D3_tos_discrimination.png](Evidence/1_discrimination/D3_tos_discrimination.png) | Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b). |
+| A-D4 | [D4_explicit_discrimination.png](Evidence/1_discrimination/D4_explicit_discrimination.png) | Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7). |
+| A-D5 | [D5_fmt_ibilik_statement.png](Evidence/1_discrimination/D5_fmt_ibilik_statement.png) | Figure D5: Free Malaysia Today reporting iBilik's compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7). |
+| A-D6 | [D6_counterpoint.png](Evidence/1_discrimination/D6_counterpoint.png) | Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6). |
+| A-D7 | [D7_restriction_counterpoint.png](Evidence/1_discrimination/D7_restriction_counterpoint.png) | Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9). |
 
 *Note: "Huzaifah" and "Muhammad Huzaifah" in A8 are counted as one poster (same linked contact number).*
 
