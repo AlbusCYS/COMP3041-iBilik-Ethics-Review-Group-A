@@ -6,7 +6,7 @@
 **University of Nottingham Malaysia**  
 **Module:** COMP3041 – Professional Ethics  
 **Submission date:** 10 December 2026  
-**Main report word count (approx.):** 3,869
+**Main report word count (approx.):** 3,917
 
 ## Group Members
 
@@ -73,16 +73,17 @@ For Part 2, we recorded the first ten listings displayed on each of five area pa
 
 *Note: Categories overlap; percentages need not sum to 100%. Source: group convenience sample of the first ten listings on five area pages (6 December 2026). See Appendix A8.*
 
+<p align="center">
+  <img width="700" alt="Figure D1" src="Evidence/1_Discrimination/D1_indian_other_excluded.png" />
+  <br>
+  <em>Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2).</em>
+</p>
 
-| <img width="700" alt="D1_indian_other_excluded" src="https://github.com/user-attachments/assets/eb55a391-51dc-4ee5-b9b0-f9c19f452a63" /> |
-|:---:|
-| *Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2).* |
-
-
-| <img width="700" alt="D2_deposit_differences" src="https://github.com/user-attachments/assets/c540d34a-23c6-44f4-b307-a3140abf2555" /> |
-|:---:|
-| *Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4).* |
-
+<p align="center">
+  <img width="700" alt="Figure D2" src="Evidence/1_Discrimination/D2_deposit_differences.png" />
+  <br>
+  <em>Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4).</em>
+</p>
 
 ### 2.2 Stakeholder Analysis
 
@@ -94,36 +95,39 @@ Renters face unequal visibility of accommodation and may waste time searching; t
 
 Edelman et al. (2017) found that Airbnb applications with distinctively African American names were 16% less likely to be accepted than otherwise identical applications with white names. Unlike our observational study of listing visibility, their experiment measured responses to applications. Meers (2024b), analysing 31,909 SpareRoom listings, found that predefined housemate preferences facilitated exclusion of housing benefit recipients. Meers (2024a) further demonstrates that changes to structuring and sorting interfaces can influence exclusion. Tushev et al. (2022), synthesising 58 studies, similarly identify software features as mechanisms enabling discrimination. Although these studies concern different markets and groups, they support the distinction between individual prejudice and platform-enabled exclusion, strengthening the case for evaluating iBilik's interface under Clauses 1.07 and 3.03.
 
+<p align="center">
+  <img width="700" alt="Figure D3" src="Evidence/1_Discrimination/D3_tos_discrimination.png" />
+  <br>
+  <em>Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b).</em>
+</p>
 
-| <img width="650" alt="D3_tos_discrimination" src="https://github.com/user-attachments/assets/0733e100-e2dc-4635-bb3e-d23dcf4f7250" /> |
-|:---:|
-| *Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b).* |
+<p align="center">
+  <img width="700" alt="Figure D4" src="Evidence/1_Discrimination/D4_explicit_discrimination.png" />
+  <br>
+  <em>Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7).</em>
+</p>
 
-
-| <img width="600" alt="D4_explicit_discrimination" src="https://github.com/user-attachments/assets/65b3abab-23d1-4273-8cc0-4e954685616d" /> |
-|:---:|
-| *Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7).* |
-
-
-| <img width="550" alt="D5_fmt_ibilik_statement" src="https://github.com/user-attachments/assets/39479359-3ca1-4ed9-9d2e-0f07ea0c174a" /> |
-|:---:|
-| *Figure D5: Free Malaysia Today reporting iBilik's compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7).* |
-
+<p align="center">
+  <img width="700" alt="Figure D5" src="Evidence/1_Discrimination/D5_fmt_ibilik_statement.png" />
+  <br>
+  <em>Figure D5: Free Malaysia Today reporting iBilik&#x27;s compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7).</em>
+</p>
 
 ### 2.4 Ethical Reflection
 
 The dilemma is not simply autonomy versus fairness. A gender-specific shared room may respond to privacy concerns, whereas excluding a renter by race before individual assessment is substantially harder to defend. Figure D6 shows all four racial categories selected, while Figure D7 describes existing Chinese female housemates without establishing an outright race ban. Removing tags alone may displace exclusion into free text (Figure D4). The Code establishes duties but does not specify exactly where justified household preferences end and discriminatory restrictions begin.
 
+<p align="center">
+  <img width="700" alt="Figure D6" src="Evidence/1_Discrimination/D6_counterpoint.png" />
+  <br>
+  <em>Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6).</em>
+</p>
 
-| <img width="700" alt="D6_counterpoint" src="https://github.com/user-attachments/assets/fcf43c44-3ed4-4c49-ab69-e3367c77e160" /> |
-|:---:|
-| *Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6).* |
-
-
-| <img width="700" alt="D7_restriction_counterpoint" src="https://github.com/user-attachments/assets/d9d35212-e98a-4922-a29e-292e6add9384" /> |
-|:---:|
-| *Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9).* |
-
+<p align="center">
+  <img width="700" alt="Figure D7" src="Evidence/1_Discrimination/D7_restriction_counterpoint.png" />
+  <br>
+  <em>Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9).</em>
+</p>
 
 ### 2.5 Recommendations
 
@@ -137,13 +141,29 @@ Part 1 identified a reported RM700 deposit scam involving an unverified listing 
 
 The Part 2 investigation reviewed registration requirements and an external rental-scam report. The Terms request a name, email, bank-account information and verified contact details (Figure S2) but do not state that a Real Estate Negotiator (REN) number or title document is compulsory. The published requirements do not establish every internal check; the listing-reliability disclaimer also assigns booking risk to members (Figure S4). A 2026 StarProperty report describes a scammer using a real but expired REN number to obtain a RM3,000 deposit (StarProperty, 2026). That case is from the wider property market, **not a confirmed iBilik incident**. It illustrates why identity and professional-credential checks should be distinguished, and why an expired credential may be misleading. The Malaysia Competition Commission (2025) identifies regulatory gaps in short-term accommodation, not necessarily all iBilik rentals.
 
-[FIGURE S1: Insert `verification disclaimer(1).png`. Caption: Terms disclaimer concerning user statements and accommodation inspection.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure S1" src="Evidence/2_Safety_Trust/S1_verification_disclaimer.png" />
+  <br>
+  <em>Figure S1: Terms disclaimer concerning user statements and accommodation inspection (iBilik, n.d.-b).</em>
+</p>
 
-[FIGURE S2: Insert `registration requirements(1).png`. Caption: Published account registration requirements.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure S2" src="Evidence/2_Safety_Trust/S2_registration_requirements.png" />
+  <br>
+  <em>Figure S2: Published account registration requirements (iBilik, n.d.-b).</em>
+</p>
 
-[FIGURE S3: Insert `Group A Part 1 Report(6).pdf, page 7, Figure 6`. Caption: Masked KYC badge and identity-document requirements identified in advertiser-app code. Extract both panels; preserve masking. Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure S3" src="Evidence/2_Safety_Trust/S3_Part1_Figure6_KYC.png" />
+  <br>
+  <em>Figure S3: Masked KYC badge and identity-document requirements identified in advertiser-app code (Group A, 2026, p. 7, Figure 6).</em>
+</p>
 
-[FIGURE S4: Insert `listing reliability disclaimer(1).png`. Caption: Terms disclaimer assigning listing and accommodation risk to members.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure S4" src="Evidence/2_Safety_Trust/S4_listing_reliability_disclaimer.png" />
+  <br>
+  <em>Figure S4: Terms disclaimer assigning listing and accommodation risk to members (iBilik, n.d.-b).</em>
+</p>
 
 ### 3.2 Stakeholder Analysis
 
@@ -171,21 +191,53 @@ Part 1 found analytics and advertising cookies before visible consent (Figure P1
 
 Part 2 compares policies and app-store declarations. The privacy policy states it was last updated on 3 May 2021 (Figure P2). It claims to honour Do Not Track while allowing third-party behavioural tracking (Figure P3a). Anonymous browsing without login does not necessarily preclude tracking; advertising based on previous visits makes the scope of anonymity unclear (Figure P3b). These statements alone do not prove tracking while Do Not Track is enabled. The reviewed policy does not clearly explain KYC identity copies. Google Play declares no data collected or shared, whereas Apple lists contact information, identifiers and other data as not linked to identity (Figures P4a–P4b; GFG Tech, 2026; iBilik Dot Com Sdn Bhd, 2026). Different platform definitions or app versions may explain this discrepancy. The privacy policy refers to notifying users within 30 business days, while Malaysian guidance concerns reporting to the Commissioner within 72 hours for reportable breaches (Figures P5a–P5b; Personal Data Protection Commissioner, 2025a). These distinct obligations warrant review, not a conclusion of regulatory non-compliance.
 
-[FIGURE P1: Insert `Group A Part 1 Report(6).pdf, page 9, Figure 9`. Caption: First-load homepage and recorded analytics and advertising cookies, 25 October 2026. Use both panels, not just P1_S11_homepage_no_cookie_banner_Part1.png; mask identifiers if needed. Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P1" src="Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png" />
+  <br>
+  <em>Figure P1: First-load homepage and recorded analytics and advertising cookies, 25 October 2026 (Group A, 2026, p. 9, Figure 9).</em>
+</p>
 
-[FIGURE P2: Insert `S01_privacy_policy_last_updated_3May2021.png`. Caption: Privacy policy showing the stated last-update date.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P2" src="Evidence/3_Privacy/P2_privacy_policy_last_updated.png" />
+  <br>
+  <em>Figure P2: Privacy policy showing the stated last-update date (iBilik, n.d.-a).</em>
+</p>
 
-[FIGURE P3a: Insert `S02_privacy_DNT_vs_behavioural_tracking.png`. Caption: Do Not Track and third-party behavioural tracking clauses.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P3a" src="Evidence/3_Privacy/P3a_do_not_track_policy.png" />
+  <br>
+  <em>Figure P3a: Do Not Track and third-party behavioural tracking clauses (iBilik, n.d.-a).</em>
+</p>
 
-[FIGURE P3b: Insert `S04_privacy_google_ads_previous_visits_profiling.png`. Caption: Policy describing advertising based on previous visits.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P3b" src="Evidence/3_Privacy/P3b_google_ads_tracking.png" />
+  <br>
+  <em>Figure P3b: Policy describing advertising based on previous visits (iBilik, n.d.-a).</em>
+</p>
 
-[FIGURE P4a: Insert `S05_googleplay_ibilikplus2_no_data_collected.png`. Caption: Google Play data safety declaration, 10 November 2026.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P4a" src="Evidence/3_Privacy/P4a_google_play_privacy.png" />
+  <br>
+  <em>Figure P4a: Google Play data safety declaration, 10 November 2026 (iBilik Dot Com Sdn Bhd, 2026).</em>
+</p>
 
-[FIGURE P4b: Insert `S06_apple_ibilikplus2_privacy_labels.png`. Caption: Apple App Store data not linked to identity declaration, 10 November 2026.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P4b" src="Evidence/3_Privacy/P4b_apple_app_store_privacy.png" />
+  <br>
+  <em>Figure P4b: Apple App Store data not linked to identity declaration, 10 November 2026 (GFG Tech, 2026).</em>
+</p>
 
-[FIGURE P5a: Insert `S07_privacy_breach_30_business_days.png`. Caption: Policy wording on notifying users within 30 business days.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P5a" src="Evidence/3_Privacy/P5a_user_breach_notification.png" />
+  <br>
+  <em>Figure P5a: Policy wording on notifying users within 30 business days (iBilik, n.d.-a).</em>
+</p>
 
-[FIGURE P5b: Insert `S08_JPDP_breach_guideline_72_hours.png`. Caption: Guideline section 6.1 on notification to the Commissioner within 72 hours.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P5b" src="Evidence/3_Privacy/P5b_JPDP_breach_notification.png" />
+  <br>
+  <em>Figure P5b: Guideline section 6.1 on notification to the Commissioner within 72 hours (Personal Data Protection Commissioner, 2025a).</em>
+</p>
 
 ### 4.2 Stakeholder Analysis
 
@@ -197,7 +249,11 @@ Visitors may be profiled without understanding the choices available. Advertiser
 
 Javed and Sajid (2024), reviewing 202 studies, identify accessibility, readability, completeness and consistency with actual practices as important dimensions of privacy-policy evaluation. This supports our comparison of iBilik's disclosures with browser observations rather than evaluating policy wording alone. Habib et al. (2019) found usability problems with deletion and opt-out mechanisms across a sample of 150 websites. This suggests that publishing privacy options is insufficient if users cannot readily exercise them. These studies inform our evaluation criteria; they do not independently demonstrate that every iBilik privacy control is deficient.
 
-[FIGURE P6: Insert `S10_privacy_taken_to_have_agreed.png`. Caption: Policy clause 1.2 treating use of services as agreement to personal-data processing.  Add source and capture date if known.]
+<p align="center">
+  <img width="700" alt="Figure P6" src="Evidence/3_Privacy/P6_implied_consent.png" />
+  <br>
+  <em>Figure P6: Policy clause 1.2 treating use of services as agreement to personal-data processing (iBilik, n.d.-a).</em>
+</p>
 
 ### 4.4 Ethical Reflection
 
@@ -215,14 +271,17 @@ Part 1 showed that iBilikPlus allows revision of subscription, credit and mainte
 
 New screenshots provide two concrete examples. In iBilikPlus clause 4.3.1(a), the initial prepayment is described in words as **“Ringgit Malaysia Two Hundred”** but numerically as **RM365.00**; clause 4.3.1(b) lists RM200 as the subsequent minimum top-up (Figure F1). This RM165 discrepancy is an editorial or pricing ambiguity pending confirmation of the authoritative amount. Separately, iBilik's terms provide for a guest refund within seven working days when a host cancels, while allowing a 10% host cancellation service fee plus taxes (Figure F2). The fee applies to hosts, not guests.
 
-| <img width="700" alt="F1-initial-prepayment" src="Evidence/4_Financial_fairness/F1-initial-prepayment.jpg" /> |
-|:---:|
-| *Figure F1: iBilikPlus clause 4.3.1(a) specifies RM200 in words but RM365 in figures; clause 4.3.1(b) lists an RM200 subsequent top-up. Captured 8 December 2026 (iBilikPlus, n.d.).* |
+<p align="center">
+  <img width="700" alt="Figure F1" src="Evidence/4_Financial_Fairness/F1_initial_prepayment.jpg" />
+  <br>
+  <em>Figure F1: iBilikPlus clause 4.3.1(a) specifies RM200 in words but RM365 in figures; clause 4.3.1(b) lists an RM200 subsequent top-up. Captured 8 December 2026 (iBilikPlus, n.d.).</em>
+</p>
 
-
-| <img width="700" alt="F2-host-cancellation" src="Evidence/4_Financial_fairness/F2-host-cancellation.jpg" /> |
-|:---:|
-| *Figure F2: Guest refund within seven working days and separate host cancellation fee of 10% plus taxes. Captured 8 December 2026 (iBilik, 2021).* |
+<p align="center">
+  <img width="700" alt="Figure F2" src="Evidence/4_Financial_Fairness/F2_host_cancellation.jpg" />
+  <br>
+  <em>Figure F2: Guest refund within seven working days and separate host cancellation fee of 10% plus taxes. Captured 8 December 2026 (iBilik, n.d.-b).</em>
+</p>
 
 ### 5.2 Stakeholder Analysis
 
@@ -351,49 +410,75 @@ Yusry, M. (2026, April 10). Four in 10 Malaysian room rentals across peninsula e
 
 ### Appendix A — Discrimination
 
-| Evidence | File | Source | Captured | Purpose |
-|---|---|---|---|---|
-| A1 | Part 1 report, p. 4, Figure 1 and Table 1 | Group A (2026) | 28 October 2026 | Search filters and baseline availability |
-| A2 | [`A2_prefer_chinese_female_only.png`](Evidence/1_discrimination/screenshots/A2_prefer_chinese_female_only.png) | [iBilik listing (L2)](https://www.ibilik.com/room-rentals/019aeae2-fff8-7bb1-a8ac-d942dcb7ba56/middle-room-at-elit-heights-bayan-baru-girl-only) | 28 October 2026 (rechecked 5 December 2026) | Explicit race, gender and relationship preference |
-| A3 | [`A3_indian_excluded.png`](Evidence/1_discrimination/screenshots/A3_indian_excluded.png) | [iBilik listing (L3)](https://www.ibilik.com/room-rentals/01a17c1e-6784-7453-b11e-632e94c95815/i-santorini-tg-tokong-middle-room-near-the-one-academy-straits-quay) | 28 October 2026 (rechecked 5 December 2026) | Listing with Indian category omitted |
-| A4 | [`A4a_indian_other_excluded.png`](Evidence/1_discrimination/screenshots/A4a_indian_other_excluded.png); [`A4b_indian_other_excluded.png`](Evidence/1_discrimination/screenshots/A4b_indian_other_excluded.png) | iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz) | 5 December 2026 | Additional structured preference examples |
-| A5 | [`A5_deposit_differences.png`](Evidence/1_discrimination/screenshots/A5_deposit_differences.png) | [iBilik listing (P8)](https://www.ibilik.com/room-rentals/019ffe88-df56-7c60-8aa6-d94fc4c9d2ef/bilik-sewa-konsep-hotel-zero-deposit-taman-abad-97lr) | 5 December 2026 | Additional nationality-dependent deposit example |
-| A6 | [`A6_listing_footer.png`](Evidence/1_discrimination/screenshots/A6_listing_footer.png) | iBilik listing page footer | 5 December 2026 | Advertiser-responsibility disclaimer |
-| A7 | [`A7_ibilik_justification.md`](Evidence/1_discrimination/A7_ibilik_justification.md) | [Free Malaysia Today (2026)](https://www.freemalaysiatoday.com/category/nation/2026/03/13/no-discrimination-ibilik-says-race-preference-feature-to-facilitate-compatibility) | 13 March 2026 (published) | Platform justification and external responses |
-| A8 | [`A8_discrimination_listings.csv`](Evidence/1_discrimination/A8_discrimination_listings.csv) | iBilik area pages (listing URLs in file) | 6 December 2026 | Convenience sample of the first ten listings on five area pages (n = 50); data underlying Table 1 and the Section 2.1 statistics |
-| A9 | [`A9_evidence_log.csv`](Evidence/1_discrimination/A9_evidence_log.csv) | iBilik listings (URLs in file) | 28 October – 5 December 2026 | Purposively selected listings illustrating discriminatory and counterpoint practices (Figures D1, D2, D4, D6, D7 and A2–A5); collected separately from, and not counted in, the A8 sample |
+| Evidence | File or source | Purpose |
+|---|---|---|
+| A1a | [A1_Part1_Figure1_filters.png](Evidence/1_Discrimination/A1_Part1_Figure1_filters.png) | Original search filters (Part 1, Figure 1). — Source: Group A (2026); captured: 28 October 2026. |
+| A1b | [A1_Part1_Table1_availability.png](Evidence/1_Discrimination/A1_Part1_Table1_availability.png) | Baseline availability (Part 1, Table 1). — Source: Group A (2026); captured: 28 October 2026. |
+| A2 | [A2_prefer_chinese_female_only.png](Evidence/1_Discrimination/A2_prefer_chinese_female_only.png) | Explicit race, gender and relationship preference — Source: [iBilik listing (L2)](https://www.ibilik.com/room-rentals/019aeae2-fff8-7bb1-a8ac-d942dcb7ba56/middle-room-at-elit-heights-bayan-baru-girl-only); captured: 28 October 2026 (rechecked 5 December 2026). |
+| A3 | [A3_indian_excluded.png](Evidence/1_Discrimination/A3_indian_excluded.png) | Listing with Indian category omitted — Source: [iBilik listing (L3)](https://www.ibilik.com/room-rentals/01a17c1e-6784-7453-b11e-632e94c95815/i-santorini-tg-tokong-middle-room-near-the-one-academy-straits-quay); captured: 28 October 2026 (rechecked 5 December 2026). |
+| A4a | [A4a_indian_other_excluded.png](Evidence/1_Discrimination/A4a_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
+| A4b | [A4b_indian_other_excluded.png](Evidence/1_Discrimination/A4b_indian_other_excluded.png) | Additional structured preference examples — Source: iBilik listings [P3](https://www.ibilik.com/room-rentals/019b8e82-63e7-7191-bf69-fc5c51f9c462/bandar-sunway-big-medium-room-with-balcony-5-mins-drive-to-sunway-pyramid-zero-deposit-available) and [P5](https://www.ibilik.com/room-rentals/019aeae3-591e-79a2-8de0-1e1d3396e255/female-unit-room-for-rent-at-setia-alamlocate-nearbysetia-city-mallkossantop-glovesetia-taipaneco-ardencensk-mer-znmz); captured: 5 December 2026. |
+| A5 | [A5_deposit_differences.png](Evidence/1_Discrimination/A5_deposit_differences.png) | Additional nationality-dependent deposit example — Source: [iBilik listing (P8)](https://www.ibilik.com/room-rentals/019ffe88-df56-7c60-8aa6-d94fc4c9d2ef/bilik-sewa-konsep-hotel-zero-deposit-taman-abad-97lr); captured: 5 December 2026. |
+| A6 | [A6_listing_footer.png](Evidence/1_Discrimination/A6_listing_footer.png) | Advertiser-responsibility disclaimer — Source: iBilik listing page footer; captured: 5 December 2026. |
+| A7 | [A7_ibilik_justification.md](Evidence/1_Discrimination/A7_ibilik_justification.md) | Platform justification and external responses — Source: [Free Malaysia Today (2026)](https://www.freemalaysiatoday.com/category/nation/2026/03/13/no-discrimination-ibilik-says-race-preference-feature-to-facilitate-compatibility); captured: 13 March 2026 (published). |
+| A8 | [A8_discrimination_listings.csv](Evidence/1_Discrimination/A8_discrimination_listings.csv) | Convenience sample of the first ten listings on five area pages (n = 50); data underlying Table 1 and the Section 2.1 statistics — Source: iBilik area pages (listing URLs in file); captured: 6 December 2026. |
+| A9 | [A9_evidence_log.csv](Evidence/1_Discrimination/A9_evidence_log.csv) | Purposively selected listings illustrating discriminatory and counterpoint practices (Figures D1, D2, D4, D6, D7 and A2–A5); collected separately from, and not counted in, the A8 sample — Source: iBilik listings (URLs in file); captured: 28 October – 5 December 2026. |
+| A10 | [Person1.md](Evidence/1_Discrimination/Person1.md) | Supporting notes — Source: Group A; captured: Part 1. |
+| A-D1 | [D1_indian_other_excluded.png](Evidence/1_Discrimination/D1_indian_other_excluded.png) | Figure D1: Structured tenant preferences listing Malay and Chinese racial categories and Malaysian nationality, captured 5 December 2026 (Appendix A9, P2). |
+| A-D2 | [D2_deposit_differences.png](Evidence/1_Discrimination/D2_deposit_differences.png) | Figure D2: Advertised zero deposit for Malaysians and one-month deposit for others, captured 28 October 2026 (Appendix A9, L4). |
+| A-D3 | [D3_tos_discrimination.png](Evidence/1_Discrimination/D3_tos_discrimination.png) | Figure D3: iBilik accommodation-listing terms prohibiting discriminatory content, captured 5 December 2026 (iBilik, n.d.-b). |
+| A-D4 | [D4_explicit_discrimination.png](Evidence/1_Discrimination/D4_explicit_discrimination.png) | Figure D4: Free-text listing excluding specified nationalities or regional groups, captured 5 December 2026 (Appendix A9, P7). |
+| A-D5 | [D5_fmt_ibilik_statement.png](Evidence/1_Discrimination/D5_fmt_ibilik_statement.png) | Figure D5: Free Malaysia Today reporting iBilik's compatibility justification, 13 March 2026 (Free Malaysia Today, 2026; Appendix A7). |
+| A-D6 | [D6_counterpoint.png](Evidence/1_Discrimination/D6_counterpoint.png) | Figure D6: Listing selecting all four racial categories and both nationality categories, captured 5 December 2026 (Appendix A9, P6). |
+| A-D7 | [D7_restriction_counterpoint.png](Evidence/1_Discrimination/D7_restriction_counterpoint.png) | Figure D7: Listing describing female accommodation and existing Chinese female housemates, captured 5 December 2026 (Appendix A9, P9). |
 
 *Note: "Huzaifah" and "Muhammad Huzaifah" in A8 are counted as one poster (same linked contact number).*
 
 ### Appendix B — Safety and Trust
 
-[SAFETY TEAMMATE: link Figures S1–S4 using actual paths and add the following supporting material.]
-
 | Evidence | File or source | Purpose |
 |---|---|---|
-| B1 | Part 1 report, p. 6, Figure 4 | Reported RM700 scam; mask names, telephone numbers and profile images |
-| B2 | Part 1 report, pp. 6–7, Figures 5–6 | Disclaimer and masked badge/code evidence |
-| B3 | `clause 1.03(1).png`; `clause 3.10(1).png` | Optional SE Code excerpts; official Code already cited |
-| B4 | StarProperty (2026), reference above | External expired-REN example, not an iBilik incident |
+| B1 | [B1_Part1_Figure4_reported_scam.png](Evidence/2_Safety_Trust/B1_Part1_Figure4_reported_scam.png) | Reported RM700 scam; historical user report, with identifying details redacted (Part 1, Figure 4). |
+| B2a | [S1_verification_disclaimer.png](Evidence/2_Safety_Trust/S1_verification_disclaimer.png) | Verification disclaimer. |
+| B2b | [S3_Part1_Figure6_KYC.png](Evidence/2_Safety_Trust/S3_Part1_Figure6_KYC.png) | Masked badge and code evidence (Part 1, Figure 6). |
+| B3a | [B3a_SE_Code_1.03.png](Evidence/2_Safety_Trust/B3a_SE_Code_1.03.png) | Optional SE Code excerpts; official Code already cited |
+| B3b | [B3b_SE_Code_3.10.png](Evidence/2_Safety_Trust/B3b_SE_Code_3.10.png) | Optional SE Code excerpts; official Code already cited |
+| B4 | [StarProperty (2026)](https://www.starproperty.my/news/rental-scam-don-t-be-the-next-victim/135382) | External expired-REN example, not an iBilik incident |
+| B-S1 | [S1_verification_disclaimer.png](Evidence/2_Safety_Trust/S1_verification_disclaimer.png) | Terms disclaimer concerning user statements and accommodation inspection (iBilik, n.d.-b). |
+| B-S2 | [S2_registration_requirements.png](Evidence/2_Safety_Trust/S2_registration_requirements.png) | Published account registration requirements (iBilik, n.d.-b). |
+| B-S3 | [S3_Part1_Figure6_KYC.png](Evidence/2_Safety_Trust/S3_Part1_Figure6_KYC.png) | Masked KYC badge and identity-document requirements identified in advertiser-app code (Group A, 2026, p. 7, Figure 6). |
+| B-S4 | [S4_listing_reliability_disclaimer.png](Evidence/2_Safety_Trust/S4_listing_reliability_disclaimer.png) | Terms disclaimer assigning listing and accommodation risk to members (iBilik, n.d.-b). |
+
 
 ### Appendix C — Privacy
 
-[PRIVACY TEAMMATE: link Figures P1–P6 and all supporting evidence below. Keep personal information, session tokens and cookie values masked.]
-
 | Evidence | File or source | Purpose |
 |---|---|---|
-| C1 | `P1_S11_homepage_no_cookie_banner_Part1.png` | Homepage without visible consent prompt; Part 1 Figure 9 includes the browser log |
-| C2 | `S03_privacy_visit_anonymously_claim.png` | Policy statement about anonymous visits |
-| C3 | `S09_JPDP_DPO_guideline_behavioural_advertising.png` | Regular and systematic monitoring example; DPO applicability requires assessment |
-| C4 | Part 1 report, p. 8, Figures 7–8 | Categories of data processed by iBilikPlus |
-| C5 | Part 1 report, pp. 9–10, Figures 9–11 and Table 2 | Cookie observations, registration and masked listing-source data |
+| C1 | [P1_Part1_Figure9_first_load_cookies.png](Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png) | Homepage without visible consent prompt and recorded cookies (Part 1, Figure 9) |
+| C2 | [C2_anonymous_browsing_claim.png.png](Evidence/3_Privacy/C2_anonymous_browsing_claim.png.png) | Policy statement about anonymous visits |
+| C3 | [C3_JPDP_DPO_guideline..png](Evidence/3_Privacy/C3_JPDP_DPO_guideline..png) | Regular and systematic monitoring example; DPO applicability requires assessment |
+| C4 | [C4_Part1_Figures7_8_data_categories.png](Evidence/3_Privacy/C4_Part1_Figures7_8_data_categories.png) | Categories of data processed by iBilikPlus (Part 1, Figures 7–8). |
+| C5a | [P1_Part1_Figure9_first_load_cookies.png](Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png) | First-load cookie observations (Part 1, Figure 9). |
+| C5b | [C5_Part1_Figure10_booking_cookies.png](Evidence/3_Privacy/C5_Part1_Figure10_booking_cookies.png) | Booking-page cookie observations (Part 1, Figure 10). |
+| C5c | [C5_Part1_Figure11_registration.png](Evidence/3_Privacy/C5_Part1_Figure11_registration.png) | Registration interface and implied consent (Part 1, Figure 11). |
+| C5d | [C5_Part1_Table2_listing_data.png](Evidence/3_Privacy/C5_Part1_Table2_listing_data.png) | Masked listing-source data (Part 1, Table 2). |
+| C-P1 | [P1_Part1_Figure9_first_load_cookies.png](Evidence/3_Privacy/P1_Part1_Figure9_first_load_cookies.png) | First-load homepage and recorded analytics and advertising cookies, 25 October 2026 (Group A, 2026, p. 9, Figure 9). |
+| C-P2 | [P2_privacy_policy_last_updated.png](Evidence/3_Privacy/P2_privacy_policy_last_updated.png) | Privacy policy showing the stated last-update date (iBilik, n.d.-a). |
+| C-P3a | [P3a_do_not_track_policy.png](Evidence/3_Privacy/P3a_do_not_track_policy.png) | Do Not Track and third-party behavioural tracking clauses (iBilik, n.d.-a). |
+| C-P3b | [P3b_google_ads_tracking.png](Evidence/3_Privacy/P3b_google_ads_tracking.png) | Policy describing advertising based on previous visits (iBilik, n.d.-a). |
+| C-P4a | [P4a_google_play_privacy.png](Evidence/3_Privacy/P4a_google_play_privacy.png) | Google Play data safety declaration, 10 November 2026 (iBilik Dot Com Sdn Bhd, 2026). |
+| C-P4b | [P4b_apple_app_store_privacy.png](Evidence/3_Privacy/P4b_apple_app_store_privacy.png) | Apple App Store data not linked to identity declaration, 10 November 2026 (GFG Tech, 2026). |
+| C-P5a | [P5a_user_breach_notification.png](Evidence/3_Privacy/P5a_user_breach_notification.png) | Policy wording on notifying users within 30 business days (iBilik, n.d.-a). |
+| C-P5b | [P5b_JPDP_breach_notification.png](Evidence/3_Privacy/P5b_JPDP_breach_notification.png) | Guideline section 6.1 on notification to the Commissioner within 72 hours (Personal Data Protection Commissioner, 2025a). |
+| C-P6 | [P6_implied_consent.png](Evidence/3_Privacy/P6_implied_consent.png) | Policy clause 1.2 treating use of services as agreement to personal-data processing (iBilik, n.d.-a). |
+
 
 ### Appendix D — Financial Fairness
 
 | Evidence | File or source | Purpose |
 |---|---|---|
-| D1 | [`F1-initial-prepayment.jpg`](Evidence/4_Financial_fairness/F1-initial-prepayment.jpg) | iBilikPlus clause 4.3.1 prepayment wording and numerical-amount discrepancy (Figure F1) |
-| D2 | [`F2-host-cancellation.jpg`](Evidence/4_Financial_fairness/F2-host-cancellation.jpg) | iBilik guest refund timeframe and distinct host cancellation fee (Figure F2) |
-| D-A1 | Part 1 report, p. 11, Figure 12 | Fee revisions and seven-day decision period |
-| D-A2 | Part 1 report, p. 11, Figure 13 | Non-refundable and non-transferable payments |
-| D-A3 | Part 1 report, p. 12, Figure 14 | Website service fees and foreign-currency processing costs |
+| F1 | [F1_initial_prepayment.jpg](Evidence/4_Financial_Fairness/F1_initial_prepayment.jpg) | iBilikPlus clause 4.3.1 prepayment wording and numerical-amount discrepancy (Figure F1) |
+| F2 | [F2_host_cancellation.jpg](Evidence/4_Financial_Fairness/F2_host_cancellation.jpg) | iBilik guest refund timeframe and distinct host cancellation fee (Figure F2) |
+| F3 | [F3_fee_revision.png](Evidence/4_Financial_Fairness/F3_fee_revision.png) | Fee revisions and seven-day decision period (Part 1, Figure 12). |
+| F4 | [F4_non_refundable_payments.png](Evidence/4_Financial_Fairness/F4_non_refundable_payments.png) | Non-refundable and non-transferable payments (Part 1, Figure 13). |
+| F5 | [F5_service_fees.png](Evidence/4_Financial_Fairness/F5_service_fees.png) | Website service fees and foreign-currency processing costs (Part 1, Figure 14). |
