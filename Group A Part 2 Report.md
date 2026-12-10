@@ -241,7 +241,7 @@ Part 2 compares policies and app-store declarations. The privacy policy states i
 
 ### 4.2 Stakeholder Analysis
 
-Visitors may be profiled without understanding the choices available. Advertisers face risks from publicly extractable contact details and collection of identity documents. Tenants using iBilikPlus entrust financial and identity data to the service. Developers and operators must balance functionality and advertising revenue against transparency and security, while regulators require accurate and proportionate processing.
+Visitors may be profiled without understanding the choices available (Figure P1; Figure P3b). Advertisers face risks from publicly extractable contact details and collection of identity documents (Part 1, Figure 6 and Table 2; Group A, 2026). Tenants using iBilikPlus entrust financial and identity data to the service (Part 1, Figures 7–8). Developers and operators must balance functionality and advertising revenue against transparency and security, while regulators require accurate and proportionate processing.
 
 ### 4.3 Software Engineering Code Analysis
 
